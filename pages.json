@@ -1,0 +1,33 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#F0EEF7",
+				"app-plus": {
+					"bounce": "none",
+					"titleNView": false
+				}
+			}
+		},
+		{
+			"path": "pages/import/import",
+			"style": {
+				"navigationStyle": "custom",
+				"backgroundColor": "#F0EEF7",
+				"app-plus": {
+					"bounce": "none",
+					"titleNView": false
+				}
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "素笺课表",
+		"navigationBarBackgroundColor": "#F0EEF7",
+		"backgroundColor": "#F0EEF7"
+	},
+	"uniIdRouter": {}
+}

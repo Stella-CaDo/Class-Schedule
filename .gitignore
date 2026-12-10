@@ -1,0 +1,22 @@
+# HBuilderX 与依赖
+.hbuilderx/
+node_modules/
+
+# 忽略构建产物与证书缓存，仅保留应用图标资源
+unpackage/*
+!unpackage/res/
+unpackage/res/*
+!unpackage/res/icons/
+
+# 打包安装包与签名证书
+*.apk
+*.aab
+*.ipa
+*.wgt
+*.keystore
+*.jks
+*.p12
+
+# 系统杂项
+.DS_Store
+Thumbs.db

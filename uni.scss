@@ -1,0 +1,26 @@
+// 素笺课表 — 流光磨砂玻璃（轻拟物玻璃拟态）设计系统变量
+// 核心规范：左上光源（~135deg）· 低饱和柔色 · 四层标准化分层 · 全局通透毛玻璃适配
+
+$glass-canvas-base: #F0EEF7;
+$glass-canvas-deep: #E7E4F2;
+
+$glass-surface-thin: rgba(255, 255, 255, 0.44);
+$glass-surface-regular: rgba(255, 255, 255, 0.58);
+$glass-surface-thick: rgba(255, 255, 255, 0.74);
+
+$glass-rim-light: rgba(255, 255, 255, 0.86);
+$glass-rim-shadow: rgba(142, 160, 184, 0.28);
+$glass-divider: rgba(145, 162, 184, 0.18);
+
+$ink-primary: #222B36;
+$ink-secondary: #536071;
+$ink-muted: #8491A2;
+
+$accent-slate-start: #556C86;
+$accent-slate-end: #3A4C63;
+$accent-slate-text: #F7FAFE;
+
+$radius-sm: 12rpx;
+$radius-md: 20rpx;
+$radius-lg: 32rpx;
+$radius-pill: 999rpx;
