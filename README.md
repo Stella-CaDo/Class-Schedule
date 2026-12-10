@@ -1,5 +1,7 @@
 # 简课表（纯本地极简课表 APP）
 
+我受够了要看课表先看广告的日常，于是花了几小时让AI完成了极简课表的APP（只是功能上简洁，美化上花了大部分时间）
+
 一款基于 **HBuilderX + uni-app (Vue 3) + HTML5+ (`plus.webview`)** 的纯本地 Android 课表应用。无广告、无账号体系、断网可用，采用轻拟物液态毛玻璃低饱和淡彩风格，聚焦 **教务系统内置登录导入** 与 **按周次离线查看课表** 两大核心体验。
 
 > **Android 安装包下载**：前往 [Releases 最新版本](https://github.com/Stella-CaDo/Class-Schedule/releases/latest) 直接下载 `.apk` 安装使用（纯净零广告）。
@@ -49,20 +51,9 @@
     └── import/import.vue           # 教务系统内置 WebView 导入页
 ```
 
-## 已预置学校：内江师范学院（新正方教务）
-
-项目已针对 **内江师范学院教务管理系统** 完成适配，下载 APK 或打包后即可直接使用：
-
-- **统一 WebVPN / 门户入口**：`https://tpass.njtc.edu.cn/app.php/portal_v4`（校内外统一访问，自动兼容代理路径前缀）
-- **抓课策略**：优先同源请求新正方接口 `/kbcx/xskbcx_cxXsgrkb.html?gnmkdm=N2151`（自动兜底 `xskbcx_cxXsKb.html` 与 `#kbgrid_table_0` 页面 DOM 解析）
+## 已预置支持系统：新正方教务系统
 
 如需微调作息时间、默认开学日期或适配其他高校：
 
 1. 打开 `config/school.js` 修改 `TIME_SLOTS`、`defaultSemesterStart`、`loginUrl` 或 `enableDemoImport`。
 2. 如需适配非新正方教务系统，可在 `adapters/schoolAdapter.js` 中扩展 `buildExtractorScript` 与 `mapRawCourseItem`。
-
-## 在 HBuilderX 中运行与打包
-
-1. 打开 **HBuilderX**，将本项目目录导入左侧项目管理器。
-2. 点击 **运行 -> 运行到手机或模拟器** 即可真机调试。
-3. 如需自行打包 APK：打开 `manifest.json` 绑定自己的 DCloud AppID，选择 **发行 -> App-Android/iOS-云打包** 即可。
